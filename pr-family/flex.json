@@ -1,0 +1,48 @@
+{
+  "type": "bubble",
+  "size": "mega",
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "paddingAll": "0px",
+    "contents": [
+      {
+        "type": "image",
+        "url": "https://dw5000tw-33.github.io/DChurch/pr-family/pr-family.jpg",
+        "size": "full",
+        "aspectRatio": "2:3",
+        "aspectMode": "fit"
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "position": "absolute",
+        "offsetStart": "12.5%",
+        "offsetTop": "69.3%",
+        "width": "75%",
+        "height": "39px",
+        "contents": [],
+        "action": {
+          "type": "uri",
+          "label": "加入 PR-Family",
+          "uri": "https://line.me/ti/g2/QVWCeHlDHCxDavtFVGMw0T1AeCKvdfPeoBQr3g?utm_source=invitation&utm_medium=QR_code&utm_campaign=default"
+        }
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "position": "absolute",
+        "offsetStart": "12.5%",
+        "offsetTop": "79.7%",
+        "width": "75%",
+        "height": "39px",
+        "contents": [],
+        "action": {
+          "type": "uri",
+          "label": "分享連結",
+          "uri": "https://liff.line.me/2012787158-PVwz4DSQ?share=card"
+        }
+      }
+    ]
+  }
+}
