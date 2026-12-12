@@ -6,11 +6,19 @@
  const buttons = [$('share'), $('shareCard')];
  const status = $('status'), retry = $('retry'), lineLink = $('lineLink'), reconnect = $('reconnect');
  let ready=false, busy=false, initializing=false, card, lastError='', recovery=false;
- const autoShare = new URLSearchParams(location.search).get('share')==='card';
+ function hasShareIntent(){
+  const outer=new URLSearchParams(location.search);
+  if(outer.get('share')==='card')return true;
+  const state=outer.get('liff.state');
+  if(!state)return false;
+  try{return new URL(state,location.origin).searchParams.get('share')==='card';}
+  catch{return new URLSearchParams(state.replace(/^.*\?/,'' )).get('share')==='card';}
+ }
+ const autoShare = hasShareIntent();
  const say = text => { status.textContent=text; };
  function sync(){buttons.forEach(b=>b.disabled=!ready||busy);reconnect.hidden=!ready||window.liff.isInClient();reconnect.disabled=busy&&!recovery;}
  function diagnostics(){
-  const sdk=window.liff, rows=['版本：20261212-3','LIFF：'+LIFF_ID];
+  const sdk=window.liff, rows=['版本：20261212-4','LIFF：'+LIFF_ID];
   if(sdk&&ready){
    rows.push('開啟環境：'+(sdk.isInClient()?'LINE LIFF 視窗':'外部瀏覽器'),'已登入：'+sdk.isLoggedIn(),'分享選單可用：'+sdk.isApiAvailable('shareTargetPicker'));
    const permission=sdk.getContext?.()?.availability?.shareTargetPicker?.permission;
@@ -37,7 +45,7 @@
  }
  function loginAgain(){
   if(!ready||(busy&&!recovery)||window.liff.isInClient())return;
-  try{if(window.liff.isLoggedIn())window.liff.logout();say('正在重新登入 LINE，登入後將再次嘗試開啟分享選單。');window.liff.login({redirectUri:ENDPOINT+'?share=card&v=3'});}
+  try{if(window.liff.isLoggedIn())window.liff.logout();say('正在重新登入 LINE，登入後將再次嘗試開啟分享選單。');window.liff.login({redirectUri:ENDPOINT+'?share=card&v=4'});}
   catch(error){lastError=String(error.code||'LOGIN_FAILED');diagnostics();say('重新登入未完成，請重新整理後再試。');}
  }
  async function shareCard(){
