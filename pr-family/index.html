@@ -1,4 +1,72 @@
 <!doctype html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#193c21"><title>PR-Family 社群邀請</title><meta name="description" content="品柔姊分享好吃好玩的，分享幸福小組的活動點滴、IG美食等一切生活的美好。"><meta property="og:title" content="PR-Family 社群邀請"><meta property="og:image" content="https://dw5000tw-33.github.io/DChurch/pr-family/pr-family.jpg"><style>
-*{box-sizing:border-box}body{margin:0;background:#102c1c;color:#fff9ef;font-family:system-ui,"Microsoft JhengHei",sans-serif}main{max-width:480px;margin:auto;padding-bottom:24px}.card{position:relative;line-height:0}.card img{width:100%;height:auto;display:block}.hotspot{position:absolute;left:12.5%;width:75%;height:8.7%;border:0;border-radius:18px;background:transparent;cursor:pointer;color:transparent}.join{top:69.3%}.share{top:79.7%}.hotspot:focus-visible{outline:3px solid #fff;outline-offset:3px}.hotspot:disabled{cursor:wait}.controls{padding:0 20px;line-height:1.7;text-align:center;font-size:14px}#status{min-height:24px;margin:8px 0}#retry{border:1px solid #c4d5a8;border-radius:10px;padding:10px 18px;color:#fff9ef;background:#426436;font:inherit;cursor:pointer}#lineLink{display:inline-block;color:#eee0ac;margin-top:8px}[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#shareCard,#reconnect{display:block;width:100%;border:1px solid #cbb3d8;border-radius:12px;padding:13px;margin:10px 0;background:#654169;color:#fff9ef;font:inherit;font-weight:700;cursor:pointer}#reconnect{background:transparent;border-color:#c4d5a8}#shareCard:disabled{opacity:.6;cursor:wait}details{text-align:left;font-size:12px;margin-top:18px;color:#cbd8c5}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><script defer src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script><script defer src="app.js?v=20261212-4"></script></head><body><main><div class="card"><img src="pr-family.jpg" width="1024" height="1536" alt="品柔姊分享好吃好玩的。PR-Family：分享幸福小組的活動點滴、IG美食等一切生活的美好。社群頻道邀請：讓我們一起回到無憂無慮的學生時代！"><a class="hotspot join" href="https://line.me/ti/g2/QVWCeHlDHCxDavtFVGMw0T1AeCKvdfPeoBQr3g?utm_source=invitation&amp;utm_medium=QR_code&amp;utm_campaign=default" aria-label="加入 PR-Family"><span class="sr-only">加入 PR-Family</span></a><button class="hotspot share" id="share" type="button" aria-label="分享 PR-Family 邀請卡" disabled><span class="sr-only">分享連結</span></button></div><div class="controls"><p>將整張邀請卡傳送到 LINE，請按下方按鈕。</p><button id="shareCard" type="button" disabled>分享 PR-Family 邀請卡</button><button id="reconnect" type="button" hidden>重新登入 LINE</button><p id="status" role="status" aria-live="polite">正在連接 LINE…</p><button id="retry" type="button" hidden>重新連接 LINE</button><br><a id="lineLink" href="https://liff.line.me/2012787158-PVwz4DSQ" hidden>在 LINE 開啟邀請卡</a><details id="diagnostics"><summary>分享遇到問題？查看連線狀態</summary><pre id="connectionState"></pre><p>若重新登入後仍無法分享，請將這段狀態截圖給管理者。</p></details></div></main></body></html>
+<html lang="zh-Hant">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#193c21">
+ <title>PR-Family 社群邀請</title>
+ <meta name="description" content="品柔姊分享好吃好玩的，分享幸福小組的活動點滴、IG美食等一切生活的美好。">
+ <meta property="og:title" content="PR-Family 社群邀請">
+ <meta property="og:image" content="https://dw5000tw-33.github.io/DChurch/pr-family/pr-family.jpg">
+ <style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#102c1c;color:#fff9ef;font-family:system-ui,"Microsoft JhengHei",sans-serif}
+  main{max-width:480px;margin:auto;padding-bottom:24px}
+  .card{position:relative;line-height:0}
+  .card img{width:100%;height:auto;display:block}
+  .hotspot{position:absolute;left:12.5%;width:75%;height:8.7%;border:0;border-radius:18px;background:transparent;cursor:pointer;color:transparent}
+  .join{top:69.3%}.share{top:79.7%}
+  .hotspot:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  .hotspot:disabled{cursor:wait}
+  .controls{padding:0 20px;line-height:1.7;text-align:center;font-size:14px}
+  #status{min-height:24px;margin:8px 0}
+  #retry{border:1px solid #c4d5a8;border-radius:10px;padding:10px 18px;color:#fff9ef;background:#426436;font:inherit;cursor:pointer}
+  #lineLink{display:inline-block;color:#eee0ac;margin-top:8px}
+  [hidden]{display:none!important}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #shareCard,#reconnect{display:block;width:100%;border:1px solid #cbb3d8;border-radius:12px;padding:13px;margin:10px 0;background:#654169;color:#fff9ef;font:inherit;font-weight:700;cursor:pointer}
+  #reconnect{background:transparent;border-color:#c4d5a8}
+  #shareCard:disabled{opacity:.6;cursor:wait}
+  details{text-align:left;font-size:12px;margin-top:18px;color:#cbd8c5}
+  pre{white-space:pre-wrap;overflow-wrap:anywhere}
+  .share-gate{display:none;min-height:100vh;padding:24px;align-items:center;justify-content:center}
+  .share-mode #inviteMain{display:none}
+  .share-mode .share-gate{display:flex}
+  .gate-panel{width:min(100%,420px);padding:38px 26px;border:1px solid #54735d;border-radius:20px;background:#153724;text-align:center;box-shadow:0 18px 48px #081b1199}
+  .gate-mark{font-size:30px;margin-bottom:10px}
+  .gate-panel h1{font-size:22px;margin:0 0 18px}
+  #shareStatus{font-size:17px;line-height:1.75;margin:0}
+  #shareHelp{font-size:15px;line-height:1.8;color:#e5dfc7;margin:20px 0 0}
+  #shareReconnect{width:100%;margin-top:22px;padding:13px;border:1px solid #c4d5a8;border-radius:12px;background:transparent;color:#fff9ef;font:inherit;font-weight:700;cursor:pointer}
+ </style>
+ <script defer src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+ <script defer src="app.js?v=20261212-5"></script>
+</head>
+<body>
+ <section id="shareGate" class="share-gate" aria-labelledby="shareTitle">
+  <div class="gate-panel">
+   <div class="gate-mark" aria-hidden="true">🍇</div>
+   <h1 id="shareTitle">PR-Family 邀請卡</h1>
+   <p id="shareStatus" role="status" aria-live="polite">正在開啟 LINE 好友選單…</p>
+   <p id="shareHelp" hidden>若沒有出現好友或群組選單，請關閉此頁，回到 LINE 卡片，再按一次「分享連結」。</p>
+   <button id="shareReconnect" type="button" hidden>重新登入 LINE</button>
+  </div>
+ </section>
+ <main id="inviteMain">
+  <div class="card">
+   <img src="pr-family.jpg" width="1024" height="1536" alt="品柔姊分享好吃好玩的。PR-Family：分享幸福小組的活動點滴、IG美食等一切生活的美好。社群頻道邀請：讓我們一起回到無憂無慮的學生時代！">
+   <a class="hotspot join" href="https://line.me/ti/g2/QVWCeHlDHCxDavtFVGMw0T1AeCKvdfPeoBQr3g?utm_source=invitation&amp;utm_medium=QR_code&amp;utm_campaign=default" aria-label="加入 PR-Family"><span class="sr-only">加入 PR-Family</span></a>
+   <button class="hotspot share" id="share" type="button" aria-label="分享 PR-Family 邀請卡" disabled><span class="sr-only">分享連結</span></button>
+  </div>
+  <div class="controls">
+   <p>將整張邀請卡傳送到 LINE，請按下方按鈕。</p>
+   <button id="shareCard" type="button" disabled>分享 PR-Family 邀請卡</button>
+   <button id="reconnect" type="button" hidden>重新登入 LINE</button>
+   <p id="status" role="status" aria-live="polite">正在連接 LINE…</p>
+   <button id="retry" type="button" hidden>重新連接 LINE</button><br>
+   <a id="lineLink" href="https://liff.line.me/2012787158-PVwz4DSQ" hidden>在 LINE 開啟邀請卡</a>
+   <details id="diagnostics"><summary>分享遇到問題？查看連線狀態</summary><pre id="connectionState"></pre><p>若重新登入後仍無法分享，請將這段狀態截圖給管理者。</p></details>
+  </div>
+ </main>
+</body>
+</html>
